@@ -1,0 +1,9 @@
+{
+  "name": "lol-aram-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A self-contained Chinese League of Legends ARAM strategy guide.",
+  "scripts": {
+    "test": "node --test tests/site.test.mjs"
+  }
+}
